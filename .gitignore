@@ -1,0 +1,22 @@
+# VS Code 本地配置
+.vscode/
+
+# Code Runner 临时文件（全局忽略，不用逐目录写）
+tempCodeRunnerFile.cpp
+tempCodeRunnerFile.exe
+tempCodeRunnerFile
+tempCodeRunnerFile.*
+
+# C++ 编译产物
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+*.lib
+
+# 构建目录
+build/
+cmake-build-*/
